@@ -30,4 +30,5 @@ function frame(now){let dt=Math.min(.04,(now-last)/1000);last=now;if(!gameOver){
 window.addEventListener('keydown',e=>{held[e.key]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();if(e.key.toLowerCase()==='l')toggleLight();if(e.code==='Space')deliver();});window.addEventListener('keyup',e=>held[e.key]=false);$('light').onclick=toggleLight;$('deliver').onclick=deliver;$('reset').onclick=()=>{level=1;score=0;goal=3;light=0;resetLevel();};
 document.querySelectorAll('[data-dir]').forEach(b=>{let k={up:'ArrowUp',down:'ArrowDown',left:'ArrowLeft',right:'ArrowRight'}[b.dataset.dir];b.addEventListener('pointerdown',e=>{e.preventDefault();held[k]=true});['pointerup','pointercancel','pointerleave'].forEach(ev=>b.addEventListener(ev,()=>held[k]=false));});
 resetLevel();requestAnimationFrame(frame);
+window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='h'&&!gameOver)msg('Hint: find '+items[customer.need].name+' at a colored item, then guide your delayed shadow to BUY.');});
 </script></body></html>
