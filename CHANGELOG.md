@@ -22,3 +22,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Record player movement speed and room boundary behavior.
 
+## Milestone 7
+
+- Document the three collectible goods: bread, flower, and crystal.
+
