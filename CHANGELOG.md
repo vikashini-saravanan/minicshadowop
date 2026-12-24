@@ -34,3 +34,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document customer and shadow meeting conditions.
 
+## Milestone 10
+
+- Record the first level delivery target and progression plan.
+
