@@ -32,4 +32,5 @@ document.querySelectorAll('[data-dir]').forEach(b=>{let k={up:'ArrowUp',down:'Ar
 resetLevel();requestAnimationFrame(frame);
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='h'&&!gameOver)msg('Hint: find '+items[customer.need].name+' at a colored item, then guide your delayed shadow to BUY.');});
 let paused=false;window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p'){paused=!paused;msg(paused?'Paused — press P to resume.':'Back to the market!');}});
+const oldDraw=draw;draw=function(){oldDraw();ctx.strokeStyle=light?'#a8b8ef55':'#53657c55';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(player.x,player.y);ctx.lineTo(shadow.x,shadow.y);ctx.stroke();};
 </script></body></html>
