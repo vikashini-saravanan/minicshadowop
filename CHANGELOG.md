@@ -38,3 +38,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Record the first level delivery target and progression plan.
 
+## Milestone 11
+
+- Add a level scaling note for increasing delivery goals.
+
