@@ -40,4 +40,5 @@ let boostUntil=0;window.addEventListener('keydown',e=>{if(e.key.toLowerCase()===
 window.addEventListener('keydown',e=>{if(e.key==='?')msg('WASD/arrows move • L light • Space deliver • H hint • P pause • B dash • R restart.');});
 const oldToggle=toggleLight;toggleLight=function(){oldToggle();canvas.setAttribute('aria-label','Market light switched; customer wants '+items[customer.need].name);};
 const oldCircle=circle;circle=function(x,y,r,col){oldCircle(x,y,r,col);};
+let combo=0;const oldDeliver=deliver;deliver=function(){let before=score;oldDeliver();if(score>before){combo++;msg('Delivery combo x'+combo+'! Keep the shadow market flowing.');}else if(!gameOver)combo=0;};
 </script></body></html>
