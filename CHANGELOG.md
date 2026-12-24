@@ -78,3 +78,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Record random customer requests as a replayability feature.
 
+## Milestone 21
+
+- Document random customer requests as a replayability feature.
+
