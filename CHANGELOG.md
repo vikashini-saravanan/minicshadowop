@@ -2,6 +2,7 @@
 
 A small browser physics puzzle prototype based on the G1280 concept. The player collects goods and coordinates with a delayed shadow to meet customers whose needs change when the light switches.
 
-## Milestone 1
+## Milestone 2
 
-- Document game concept, category, and main player objective.
+- Document the starter level's calm single-room learning focus.
+
