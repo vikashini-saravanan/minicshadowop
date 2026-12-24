@@ -62,3 +62,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document the status-message feedback for player actions.
 
+## Milestone 17
+
+- Record the canvas grid as a navigation aid.
+
