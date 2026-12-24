@@ -74,3 +74,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document the player and shadow visual distinction.
 
+## Milestone 20
+
+- Record random customer requests as a replayability feature.
+
