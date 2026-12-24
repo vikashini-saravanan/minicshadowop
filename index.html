@@ -50,4 +50,5 @@ const basePick=pick;pick=function(){let n=goods.length;basePick();if(goods.lengt
 const baseResetLevel=resetLevel;resetLevel=function(){baseResetLevel();msg('Level '+level+' • '+goal+' orders needed • customer wants '+items[customer.need].name+'.');};
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='c'&&!gameOver){customer.need=(customer.need+1)%3;hud();msg('Practice mode: customer order changed to '+items[customer.need].name+'.');}});
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p')msg(paused?'Paused. Press P to resume.':'Market resumed!');});
+const priorDeliverA=deliver;deliver=function(){let oldScore=score;priorDeliverA();if(score>oldScore)msg('★ Delivered successfully! '+score+' completed orders.');};
 </script></body></html>
