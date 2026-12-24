@@ -30,3 +30,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add the matching-good delivery rule to the gameplay notes.
 
+## Milestone 9
+
+- Document customer and shadow meeting conditions.
+
