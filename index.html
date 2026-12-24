@@ -36,4 +36,5 @@ const oldDraw=draw;draw=function(){oldDraw();ctx.strokeStyle=light?'#a8b8ef55':'
 const oldHud=hud;hud=function(){oldHud();$('deliver').title=inventory?'Carrying '+inventory.name:'No item carried';};
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='o')msg('Current customer order: '+items[customer.need].name+' — check the market light.');});
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='r')$('reset').click();});
+let boostUntil=0;window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='b'&&!gameOver){boostUntil=performance.now()+3500;msg('Market dash activated for 3 seconds!');}});const baseMove=move;move=function(dt){let saved=player.x;let before=performance.now();baseMove(dt);if(before<boostUntil){player.x=saved+(player.x-saved)*1.45;player.y=Math.max(25,Math.min(495,player.y));player.x=Math.max(25,Math.min(875,player.x));}};
 </script></body></html>
