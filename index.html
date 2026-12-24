@@ -34,4 +34,5 @@ window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='h'&&!gameOver)ms
 let paused=false;window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p'){paused=!paused;msg(paused?'Paused — press P to resume.':'Back to the market!');}});
 const oldDraw=draw;draw=function(){oldDraw();ctx.strokeStyle=light?'#a8b8ef55':'#53657c55';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(player.x,player.y);ctx.lineTo(shadow.x,shadow.y);ctx.stroke();};
 const oldHud=hud;hud=function(){oldHud();$('deliver').title=inventory?'Carrying '+inventory.name:'No item carried';};
+window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='o')msg('Current customer order: '+items[customer.need].name+' — check the market light.');});
 </script></body></html>
