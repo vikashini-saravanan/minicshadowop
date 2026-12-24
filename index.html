@@ -31,4 +31,5 @@ window.addEventListener('keydown',e=>{held[e.key]=true;if(['ArrowUp','ArrowDown'
 document.querySelectorAll('[data-dir]').forEach(b=>{let k={up:'ArrowUp',down:'ArrowDown',left:'ArrowLeft',right:'ArrowRight'}[b.dataset.dir];b.addEventListener('pointerdown',e=>{e.preventDefault();held[k]=true});['pointerup','pointercancel','pointerleave'].forEach(ev=>b.addEventListener(ev,()=>held[k]=false));});
 resetLevel();requestAnimationFrame(frame);
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='h'&&!gameOver)msg('Hint: find '+items[customer.need].name+' at a colored item, then guide your delayed shadow to BUY.');});
+let paused=false;window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p'){paused=!paused;msg(paused?'Paused — press P to resume.':'Back to the market!');}});
 </script></body></html>
