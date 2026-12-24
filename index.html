@@ -45,4 +45,5 @@ const oldResetButton=$('reset').onclick;$('reset').onclick=()=>{combo=0;oldReset
 const baseDraw2=draw;draw=function(){baseDraw2();ctx.fillStyle=light?'#526dff12':'#ffd45a12';ctx.fillRect(0,0,900,520);};
 const baseDraw3=draw;draw=function(){baseDraw3();if(inventory){ctx.fillStyle=inventory.color;ctx.fillRect(18,18,12,12);ctx.fillStyle=light?'#fff':'#172238';ctx.font='bold 14px system-ui';ctx.fillText('Carrying '+inventory.name,38,30);}};
 const baseDraw4=draw;draw=function(){baseDraw4();let d=Math.round(Math.hypot(shadow.x-customer.x,shadow.y-customer.y));ctx.fillStyle=light?'#fff':'#172238';ctx.font='bold 14px system-ui';ctx.fillText('Shadow distance: '+d,18,500);};
+const baseFrame=frame;frame=function(now){baseFrame(now);if(!gameOver&&Math.hypot(shadow.x-customer.x,shadow.y-customer.y)<70)msg('Shadow is at the customer! Press Space to deliver.');};
 </script></body></html>
