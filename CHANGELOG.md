@@ -86,3 +86,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add a quick-start guide for running the game locally.
 
+## Milestone 23
+
+- Document accessibility labels and visible keyboard instructions.
+
