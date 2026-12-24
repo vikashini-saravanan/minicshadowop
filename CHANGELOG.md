@@ -6,3 +6,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document the starter level's calm single-room learning focus.
 
+## Milestone 3
+
+- Describe the delayed shadow replay mechanic and its two-second lag.
+
