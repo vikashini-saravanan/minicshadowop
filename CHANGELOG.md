@@ -82,3 +82,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document random customer requests as a replayability feature.
 
+## Milestone 22
+
+- Add a quick-start guide for running the game locally.
+
