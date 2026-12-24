@@ -52,4 +52,5 @@ window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='c'&&!gameOver){c
 window.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p')msg(paused?'Paused. Press P to resume.':'Market resumed!');});
 const priorDeliverA=deliver;deliver=function(){let oldScore=score;priorDeliverA();if(score>oldScore)msg('★ Delivered successfully! '+score+' completed orders.');};
 const priorDrawA=draw;draw=function(){priorDrawA();ctx.strokeStyle='#ffcf65';ctx.lineWidth=2;ctx.beginPath();ctx.arc(customer.x,customer.y,39,0,Math.PI*2);ctx.stroke();};
+const priorDrawB=draw;draw=function(){priorDrawB();ctx.fillStyle=light?'#fff':'#172238';ctx.font='13px system-ui';ctx.fillText('Shadow replay is delayed by 2 seconds',18,48);};
 </script></body></html>
