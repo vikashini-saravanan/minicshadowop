@@ -1,0 +1,7 @@
+# Mimic Shadow Markets — Development Changelog
+
+A small browser physics puzzle prototype based on the G1280 concept. The player collects goods and coordinates with a delayed shadow to meet customers whose needs change when the light switches.
+
+## Milestone 1
+
+- Document game concept, category, and main player objective.
