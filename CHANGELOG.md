@@ -46,3 +46,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document the HUD indicators for level, score, light, and delay.
 
+## Milestone 13
+
+- Record the bright sun market visual theme.
+
