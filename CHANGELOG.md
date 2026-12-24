@@ -90,3 +90,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Document accessibility labels and visible keyboard instructions.
 
+## Milestone 24
+
+- Record the prototype scope and future improvement ideas.
+
