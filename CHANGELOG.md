@@ -66,3 +66,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Record the canvas grid as a navigation aid.
 
+## Milestone 18
+
+- Add responsive layout and touch-friendly canvas notes.
+
