@@ -43,4 +43,5 @@ const oldCircle=circle;circle=function(x,y,r,col){oldCircle(x,y,r,col);};
 let combo=0;const oldDeliver=deliver;deliver=function(){let before=score;oldDeliver();if(score>before){combo++;msg('Delivery combo x'+combo+'! Keep the shadow market flowing.');}else if(!gameOver)combo=0;};
 const oldResetButton=$('reset').onclick;$('reset').onclick=()=>{combo=0;oldResetButton();};
 const baseDraw2=draw;draw=function(){baseDraw2();ctx.fillStyle=light?'#526dff12':'#ffd45a12';ctx.fillRect(0,0,900,520);};
+const baseDraw3=draw;draw=function(){baseDraw3();if(inventory){ctx.fillStyle=inventory.color;ctx.fillRect(18,18,12,12);ctx.fillStyle=light?'#fff':'#172238';ctx.font='bold 14px system-ui';ctx.fillText('Carrying '+inventory.name,38,30);}};
 </script></body></html>
