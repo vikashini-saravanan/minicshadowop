@@ -42,3 +42,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add a level scaling note for increasing delivery goals.
 
+## Milestone 12
+
+- Document the HUD indicators for level, score, light, and delay.
+
