@@ -58,3 +58,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add restart and replay behavior to the development notes.
 
+## Milestone 16
+
+- Document the status-message feedback for player actions.
+
