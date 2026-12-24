@@ -70,3 +70,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add responsive layout and touch-friendly canvas notes.
 
+## Milestone 19
+
+- Document the player and shadow visual distinction.
+
