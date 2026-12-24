@@ -10,3 +10,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Describe the delayed shadow replay mechanic and its two-second lag.
 
+## Milestone 4
+
+- Add light switching and customer demand changes.
+
