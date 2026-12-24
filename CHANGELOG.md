@@ -14,3 +14,7 @@ A small browser physics puzzle prototype based on the G1280 concept. The player 
 
 - Add light switching and customer demand changes.
 
+## Milestone 5
+
+- Add keyboard controls and the delivery interaction guide.
+
